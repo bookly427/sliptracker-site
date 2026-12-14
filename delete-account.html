@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ลบบัญชี — SlipTracker</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
+         background: #f5f8f6; color: #1d2a24; line-height: 1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { border-bottom: 1px solid #d5e3dd; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.6rem; margin: 0 0 6px; color: #14684a; }
+  h2 { font-size: 1.15rem; margin-top: 28px; color: #14684a; }
+  .box { background: #ffffff; border: 1px solid #d5e3dd; border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
+  .danger { border-color: #e7b8b8; background: #fff7f7; }
+  .muted { color: #5c6b64; font-size: 0.9rem; }
+  ol, ul { padding-left: 1.3rem; }
+  a { color: #14684a; }
+  code { background: #eef4f1; border-radius: 6px; padding: 1px 6px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>ขอลบบัญชีและข้อมูล — SlipTracker</h1>
+  <p class="muted">แอป SlipTracker (com.blyfy.sliptracker) · ปรับปรุงล่าสุด 12 ธันวาคม 2026</p>
+</header>
+
+<div class="box">
+  <strong>ข้อมูลของคุณอยู่ในเครื่อง:</strong> สลิป บิล รูป และ PIN ถูกเก็บไว้บนโทรศัพท์ของคุณเท่านั้น
+  ผู้พัฒนาไม่มีเซิร์ฟเวอร์หรือสำเนาข้อมูลของคุณ
+</div>
+
+<h2>วิธีที่ 1 — ลบในแอป (แนะนำ ทันที)</h2>
+<ol>
+  <li>เปิดแอป SlipTracker และปลดล็อกด้วย PIN หากเปิดใช้การล็อกแอป</li>
+  <li>ไปที่ <strong>ตั้งค่า</strong></li>
+  <li>เลื่อนลงล่างสุด แตะ <strong>ลบบัญชีและข้อมูลในเครื่อง</strong></li>
+  <li>ยืนยัน <strong>ลบทั้งหมด</strong></li>
+</ol>
+<p>ระบบจะลบสลิป บิล รูปที่แอปจัดเก็บ ไฟล์สำรองในแอป PIN และการตั้งค่าที่เก็บอยู่ในแอป
+จากนั้นจะออกจากระบบใน SlipTracker บัญชี Google ของคุณจะไม่ถูกลบ</p>
+
+<h2>วิธีที่ 2 — ขอผ่านเว็บ</h2>
+<p>หากคุณไม่สามารถเปิดแอปได้ ส่งอีเมลถึง
+<a href="mailto:booklyft427@gmail.com?subject=ขอลบบัญชี%20SlipTracker">booklyft427@gmail.com</a>
+ใช้หัวข้อ <code>ขอลบบัญชี SlipTracker</code> และอธิบายปัญหาที่ทำให้ไม่สามารถลบข้อมูลผ่านแอปได้</p>
+<div class="box danger">
+  <strong>หมายเหตุด้านความปลอดภัย:</strong> เราไม่มีทางเข้าถึงข้อมูลในเครื่องของคุณจากระยะไกล
+  การขอลบบนเว็บจะใช้เพื่อยืนยันคำขอและแนะนำขั้นตอนการลบในเครื่องให้คุณ
+  ไม่ใช่การลบข้อมูลจากเซิร์ฟเวอร์ (เพราะไม่มีเซิร์ฟเวอร์เก็บข้อมูล)
+</div>
+<p>ไม่ต้องส่งรหัสผ่าน รหัส PIN หรือรูปสลิปมาพร้อมคำขอ</p>
+
+<h2>ข้อมูลที่จะถูกลบ</h2>
+<ul>
+  <li>รายการสลิปและรูปสลิปที่แอปบันทึกไว้ในเครื่อง</li>
+  <li>บิล รายการบิลต่อเนื่อง และประวัติการแจ้งเตือน</li>
+  <li>โปรไฟล์ ชื่อ และเลขท้ายบัญชีที่คุณตั้งไว้</li>
+  <li>PIN และข้อมูลล็อกแอป</li>
+  <li>ไฟล์ส่งออก/ไฟล์สำรองที่แอปสร้างไว้ในพื้นที่ของแอป</li>
+</ul>
+<p>รูปต้นฉบับในแกลเลอรีของคุณไม่ถูกลบ และไฟล์ CSV ที่คุณส่งออกไปแล้วอยู่นอกแอป</p>
+
+<h2>ลบด้วยการถอนการติดตั้ง</h2>
+<p>การถอนการติดตั้งแอปจะลบข้อมูลในเครื่องตามระบบปฏิบัติการ Android</p>
+
+<footer>
+  <p class="muted"><a href="index.html">หน้าหลัก</a> · <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+</footer>
+</main>
+</body>
+</html>
